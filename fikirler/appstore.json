@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:06:41.033Z",
+ "updated": "2026-12-02T02:36:12.178Z",
  "apps": [
   {
    "id": "6832213447",
@@ -10,13 +10,20 @@
     {
      "id": "8188c842-ce12-49bb-87ab-c3c8d470c1b9",
      "version": "1.0",
-     "state": "PREPARE_FOR_SUBMISSION",
+     "state": "WAITING_FOR_REVIEW",
      "platform": "IOS",
      "created": "2026-11-08T02:01:52-08:00",
      "whatsNew": ""
     }
    ],
    "builds": [
+    {
+     "build": "16",
+     "version": "",
+     "uploaded": "2026-12-01T12:34:24-08:00",
+     "state": "VALID",
+     "expired": false
+    },
     {
      "build": "15",
      "version": "",
@@ -79,17 +86,10 @@
      "uploaded": "2026-11-08T03:04:46-08:00",
      "state": "VALID",
      "expired": false
-    },
-    {
-     "build": "3",
-     "version": "",
-     "uploaded": "2026-11-08T02:27:33-08:00",
-     "state": "VALID",
-     "expired": false
     }
    ],
    "live": null,
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/b2/ee/7db2eefe-20a9-de98-bf92-37ff5222c5c0/AppIcon60x60@2x.png/256x256bb.png"
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/1a/1f/941a1f78-4284-57a5-31b7-458266d3abb0/AppIcon60x60@2x.png/256x256bb.png"
   },
   {
    "id": "6835206499",
