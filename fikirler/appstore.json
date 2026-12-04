@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:36:12.178Z",
+ "updated": "2026-12-04T20:53:22.048Z",
  "apps": [
   {
    "id": "6832213447",
@@ -8,15 +8,44 @@
    "sku": "kaleo001",
    "versions": [
     {
+     "id": "ac40e7ff-da25-446e-969f-da928087159d",
+     "version": "1.0.1",
+     "state": "WAITING_FOR_REVIEW",
+     "platform": "IOS",
+     "created": "2026-12-04T05:31:27-08:00",
+     "whatsNew": "Artık Kaleo'yu ücretsiz deneyebilirsin: her gün 1 fotoğraf ya da yazı analizi ve sınırsız barkod okutma ücretsiz. Premium ile analizler sınırsız."
+    },
+    {
      "id": "8188c842-ce12-49bb-87ab-c3c8d470c1b9",
      "version": "1.0",
-     "state": "WAITING_FOR_REVIEW",
+     "state": "READY_FOR_DISTRIBUTION",
      "platform": "IOS",
      "created": "2026-11-08T02:01:52-08:00",
      "whatsNew": ""
     }
    ],
    "builds": [
+    {
+     "build": "19",
+     "version": "",
+     "uploaded": "2026-12-04T05:16:43-08:00",
+     "state": "VALID",
+     "expired": false
+    },
+    {
+     "build": "18",
+     "version": "",
+     "uploaded": "2026-12-04T04:51:20-08:00",
+     "state": "VALID",
+     "expired": false
+    },
+    {
+     "build": "17",
+     "version": "",
+     "uploaded": "2026-12-04T04:45:15-08:00",
+     "state": "VALID",
+     "expired": false
+    },
     {
      "build": "16",
      "version": "",
@@ -65,31 +94,17 @@
      "uploaded": "2026-11-21T12:23:39-08:00",
      "state": "VALID",
      "expired": false
-    },
-    {
-     "build": "7",
-     "version": "",
-     "uploaded": "2026-11-08T03:33:08-08:00",
-     "state": "VALID",
-     "expired": false
-    },
-    {
-     "build": "5",
-     "version": "",
-     "uploaded": "2026-11-08T03:12:15-08:00",
-     "state": "VALID",
-     "expired": false
-    },
-    {
-     "build": "4",
-     "version": "",
-     "uploaded": "2026-11-08T03:04:46-08:00",
-     "state": "VALID",
-     "expired": false
     }
    ],
-   "live": null,
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/1a/1f/941a1f78-4284-57a5-31b7-458266d3abb0/AppIcon60x60@2x.png/256x256bb.png"
+   "live": {
+    "version": "1.0",
+    "releaseDate": "2026-12-04T11:00:43Z",
+    "url": "https://apps.apple.com/tr/app/kaleo/id6832213447?uo=4",
+    "notes": "",
+    "rating": 0,
+    "ratings": 0
+   },
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/02/d1/9002d1e8-9729-67b8-d3d2-c715dbcc28d5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6835206499",
