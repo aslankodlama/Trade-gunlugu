@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:37:13.379Z",
+ "updated": "2026-12-06T20:33:45.280Z",
  "apps": [
   {
    "id": "6832213447",
@@ -7,6 +7,14 @@
    "bundleId": "com.abdullahaslan.kaleo",
    "sku": "kaleo001",
    "versions": [
+    {
+     "id": "23e7841a-9bbc-47d8-abfc-aa9d19456061",
+     "version": "1.0.2",
+     "state": "PREPARE_FOR_SUBMISSION",
+     "platform": "IOS",
+     "created": "2026-12-06T11:29:26-08:00",
+     "whatsNew": "Kaleo'nun en büyük güncellemesi!\n• Sesle ekle: \"iki yumurta ve bir dilim peynir\" de, öğünün eklensin.\n• Apple Sağlık: yaşın, boyun ve kilon tek dokunuşla gelsin, tartıların otomatik eklensin.\n• Tartıyı çek: tartının fotoğrafını çek, kilon kendiliğinden yazılsın.\n• Yenilenen İlerleme: hedef yolculuğu, akıcı kilo grafiği, haftalık sütunlar ve aylık takvim.\n• Yeni profil: profil fotoğrafı ve sade, açılır menüler.\n• Kişisel kurulum: adın, motivasyonun, günlük öğün sayın ve öğün hatırlatmaları.\n• Kaleo artık İngilizce ve Rusça da konuşuyor."
+    },
     {
      "id": "ac40e7ff-da25-446e-969f-da928087159d",
      "version": "1.0.1",
@@ -25,6 +33,20 @@
     }
    ],
    "builds": [
+    {
+     "build": "21",
+     "version": "",
+     "uploaded": "2026-12-06T09:36:07-08:00",
+     "state": "VALID",
+     "expired": false
+    },
+    {
+     "build": "20",
+     "version": "",
+     "uploaded": "2026-12-06T03:59:54-08:00",
+     "state": "VALID",
+     "expired": false
+    },
     {
      "build": "19",
      "version": "",
@@ -80,20 +102,6 @@
      "uploaded": "2026-11-22T06:54:46-08:00",
      "state": "VALID",
      "expired": false
-    },
-    {
-     "build": "11",
-     "version": "",
-     "uploaded": "2026-11-21T13:29:12-08:00",
-     "state": "VALID",
-     "expired": false
-    },
-    {
-     "build": "8",
-     "version": "",
-     "uploaded": "2026-11-21T12:23:39-08:00",
-     "state": "VALID",
-     "expired": false
     }
    ],
    "live": {
@@ -102,7 +110,7 @@
     "url": "https://apps.apple.com/tr/app/kaleo/id6832213447?uo=4",
     "notes": "Artık Kaleo'yu ücretsiz deneyebilirsin: her gün 1 fotoğraf ya da yazı analizi ve sınırsız barkod okutma ücretsiz. Premium ile analizler sınırsız.",
     "rating": 5,
-    "ratings": 1
+    "ratings": 2
    },
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/ae/58/aaae58bb-7a21-7791-5cd4-fdc0a6abeb77/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
