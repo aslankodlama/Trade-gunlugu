@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:33:45.280Z",
+ "updated": "2026-12-07T08:17:26.149Z",
  "apps": [
   {
    "id": "6832213447",
@@ -10,7 +10,7 @@
     {
      "id": "23e7841a-9bbc-47d8-abfc-aa9d19456061",
      "version": "1.0.2",
-     "state": "PREPARE_FOR_SUBMISSION",
+     "state": "WAITING_FOR_REVIEW",
      "platform": "IOS",
      "created": "2026-12-06T11:29:26-08:00",
      "whatsNew": "Kaleo'nun en büyük güncellemesi!\n• Sesle ekle: \"iki yumurta ve bir dilim peynir\" de, öğünün eklensin.\n• Apple Sağlık: yaşın, boyun ve kilon tek dokunuşla gelsin, tartıların otomatik eklensin.\n• Tartıyı çek: tartının fotoğrafını çek, kilon kendiliğinden yazılsın.\n• Yenilenen İlerleme: hedef yolculuğu, akıcı kilo grafiği, haftalık sütunlar ve aylık takvim.\n• Yeni profil: profil fotoğrafı ve sade, açılır menüler.\n• Kişisel kurulum: adın, motivasyonun, günlük öğün sayın ve öğün hatırlatmaları.\n• Kaleo artık İngilizce ve Rusça da konuşuyor."
