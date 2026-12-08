@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:17:26.149Z",
+ "updated": "2026-12-08T02:02:19.550Z",
  "apps": [
   {
    "id": "6832213447",
@@ -10,7 +10,7 @@
     {
      "id": "23e7841a-9bbc-47d8-abfc-aa9d19456061",
      "version": "1.0.2",
-     "state": "WAITING_FOR_REVIEW",
+     "state": "READY_FOR_DISTRIBUTION",
      "platform": "IOS",
      "created": "2026-12-06T11:29:26-08:00",
      "whatsNew": "Kaleo'nun en büyük güncellemesi!\n• Sesle ekle: \"iki yumurta ve bir dilim peynir\" de, öğünün eklensin.\n• Apple Sağlık: yaşın, boyun ve kilon tek dokunuşla gelsin, tartıların otomatik eklensin.\n• Tartıyı çek: tartının fotoğrafını çek, kilon kendiliğinden yazılsın.\n• Yenilenen İlerleme: hedef yolculuğu, akıcı kilo grafiği, haftalık sütunlar ve aylık takvim.\n• Yeni profil: profil fotoğrafı ve sade, açılır menüler.\n• Kişisel kurulum: adın, motivasyonun, günlük öğün sayın ve öğün hatırlatmaları.\n• Kaleo artık İngilizce ve Rusça da konuşuyor."
@@ -105,14 +105,14 @@
     }
    ],
    "live": {
-    "version": "1.0.1",
-    "releaseDate": "2026-12-05T01:04:28Z",
-    "url": "https://apps.apple.com/tr/app/kaleo/id6832213447?uo=4",
-    "notes": "Artık Kaleo'yu ücretsiz deneyebilirsin: her gün 1 fotoğraf ya da yazı analizi ve sınırsız barkod okutma ücretsiz. Premium ile analizler sınırsız.",
+    "version": "1.0.2",
+    "releaseDate": "2026-12-07T14:38:49Z",
+    "url": "https://apps.apple.com/tr/app/kaleo-photo-calorie-tracker/id6832213447?uo=4",
+    "notes": "Kaleo's biggest update yet!\n• Voice add: say \"two eggs and a slice of cheese\" and your meal is added.\n• Apple Health: fill in your age, height and weight in one tap and log weigh-ins automatically.\n• Snap your scale: take a photo of your scale and your weight is filled in.\n• New Progress screen: goal journey, smooth weight chart, weekly bars and a monthly calendar.\n• New profile: profile photo and clean, collapsible menus.\n• Personal setup: your name, motivation, meals per day and meal reminders.\n• Kaleo now speaks English and Russian.",
     "rating": 5,
     "ratings": 2
    },
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/ae/58/aaae58bb-7a21-7791-5cd4-fdc0a6abeb77/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/6f/0f/2b6f0f2d-e864-6a36-a6f3-1026860cf7e3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "id": "6835206499",
